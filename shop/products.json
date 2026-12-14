@@ -1,0 +1,695 @@
+{
+  "_edit": "Drop in real photos and videos by editing paths in this file. image: a path such as images/bc-01.jpg, or an empty string for the photo placeholder. imageConcept true shows the concept-image note. video.mp4 is an mp4 path. video.youtube is a YouTube URL or an 11-character id. video.poster is an optional image used with mp4. Leave both video fields empty to show the video placeholder. featureVideo is the page film and uses the same three fields. Leave price empty to show 价格即将公布. The hero photo is shop/images/hero.jpg.",
+  "featureVideo": {
+    "mp4": "",
+    "youtube": "",
+    "poster": ""
+  },
+  "categories": [
+    {
+      "id": "chains",
+      "title": {
+        "zh": "串珠/珍珠手机链",
+        "en": "Beaded & pearl phone chains"
+      },
+      "lead": {
+        "zh": "珍珠串珠手机链 · 手腕上的小首饰",
+        "en": "Pearl & Bead Phone Charm Chain"
+      },
+      "description": {
+        "zh": "一条小小的珠链，让手机也有了“戴首饰”的好心情。搭配简单的素色壳，干净又有一点温柔的小心思。",
+        "en": "A small string of pearls that makes your phone feel a little more dressed up. Pair it with a simple case for a look that is clean and quietly sweet."
+      },
+      "image": "images/chain.jpg",
+      "imageConcept": true,
+      "imageAlt": {
+        "zh": "概念图：粉白珍珠串珠手机链，扣在浅粉手机壳上",
+        "en": "Concept image: a pink and white pearl phone chain on a pale pink case"
+      }
+    },
+    {
+      "id": "straps",
+      "title": {
+        "zh": "挂绳",
+        "en": "Crossbody straps"
+      },
+      "lead": {
+        "zh": "宽柔斜挎挂绳 · 双手都自由",
+        "en": "Soft Wide Crossbody Lanyard"
+      },
+      "description": {
+        "zh": "把手机斜挎在身上，双手就能自在拎包、购物、拍照。宽宽软软的肩带，是出门时安静又好用的小帮手。",
+        "en": "Wear your phone across the body and keep both hands free. A soft, wide strap that quietly makes everyday outings easier."
+      },
+      "image": "images/strap.jpg",
+      "imageConcept": true,
+      "imageAlt": {
+        "zh": "概念图：粉色宽肩带斜挎挂绳",
+        "en": "Concept image: a pink wide crossbody phone strap"
+      }
+    },
+    {
+      "id": "rings",
+      "title": {
+        "zh": "指环支架",
+        "en": "Ring grips"
+      },
+      "lead": {
+        "zh": "磁吸指环支架 · 握得稳，也立得住",
+        "en": "Magnetic Ring Grip Stand"
+      },
+      "description": {
+        "zh": "指尖一套，握得稳；翻开一立，就成了小小支架。追剧、视频通话、拍照时都很顺手。",
+        "en": "Slip a finger through for a steady hold, flip it open for a tiny stand. Handy for shows, video calls and photos."
+      },
+      "image": "images/ring.jpg",
+      "imageConcept": true,
+      "imageAlt": {
+        "zh": "概念图：香槟金磁吸指环支架，翻开立在手机背面",
+        "en": "Concept image: a champagne-gold magnetic ring grip opened as a stand on a phone"
+      }
+    },
+    {
+      "id": "grips",
+      "title": {
+        "zh": "气囊支架",
+        "en": "Grip sockets"
+      },
+      "lead": {
+        "zh": "透明磁吸气囊支架",
+        "en": "Clear Magnetic Grip"
+      },
+      "description": {
+        "zh": "透明气囊款，简约不挡手机壳花色，可握持。",
+        "en": "Clear grip that doesn't hide your case design. Easy to hold."
+      },
+      "image": "",
+      "imageConcept": false
+    },
+    {
+      "id": "wallets",
+      "title": {
+        "zh": "卡包",
+        "en": "Magnetic wallets"
+      },
+      "lead": {
+        "zh": "磁吸卡包 · 只带需要的，轻轻出门",
+        "en": "Magnetic Card Wallet"
+      },
+      "description": {
+        "zh": "出门只带一部手机、一张卡，就够了。柔和的奶油色卡包吸在背后，简单整洁，也好看。",
+        "en": "Sometimes one phone and one card is all you need. A soft cream wallet that sits neatly on the back of your phone, simple and good-looking."
+      },
+      "image": "images/wallet.jpg",
+      "imageConcept": true,
+      "imageAlt": {
+        "zh": "概念图：奶油色磁吸卡包，翻开撑在手机背面",
+        "en": "Concept image: a cream magnetic wallet opened as a stand on a phone"
+      }
+    },
+    {
+      "id": "cases",
+      "title": {
+        "zh": "手机壳",
+        "en": "Cases"
+      },
+      "lead": {
+        "zh": "波点美学手机壳 · 不吵闹的少女感",
+        "en": "Polka-Dot Aesthetic Phone Case"
+      },
+      "description": {
+        "zh": "小小的波点，是日常里一点点温柔的设计感。不张扬，却有自己的风格，和珍珠手机链很搭。",
+        "en": "Small dots, a little gentle design in everyday life. Not loud, but with a style of its own, and a lovely match for the pearl phone chain."
+      },
+      "image": "images/case.jpg",
+      "imageConcept": true,
+      "imageAlt": {
+        "zh": "概念图：奶白底、淡粉与可可棕波点的手机壳",
+        "en": "Concept image: a cream phone case with pale pink and cocoa polka dots"
+      }
+    },
+    {
+      "id": "screens",
+      "title": {
+        "zh": "钢化膜",
+        "en": "Screen protectors"
+      },
+      "lead": {
+        "zh": "透亮钢化膜 · 清透如无",
+        "en": "Crystal-Clear Tempered Glass"
+      },
+      "description": {
+        "zh": "让屏幕保持原本的样子，就是最舒服的保护。清透的玻璃膜贴上之后几乎感觉不到它的存在，滑动顺手，日常使用更安心。",
+        "en": "The best protection is the kind you barely notice. A clear glass film that keeps your screen looking just as it should, with a smooth feel under your fingertip."
+      },
+      "image": "images/screen.jpg",
+      "imageConcept": true,
+      "imageAlt": {
+        "zh": "概念图：透明钢化膜悬在手机上方，旁边有一个浅色框",
+        "en": "Concept image: a clear screen protector above a phone, with a pale frame beside it"
+      }
+    }
+  ],
+  "products": [
+    {
+      "sku": "BC-01",
+      "category": "chains",
+      "title": {
+        "zh": "粉色花朵串珠手腕手机链",
+        "en": "Pink Flower Beaded Phone Wrist Strap Charm"
+      },
+      "description": {
+        "zh": "粉色小花和透明珠子串成的手腕链，挂在手机上可爱又防滑落。",
+        "en": "Sweet pink flower and clear beads on a wrist strap. Cute, lightweight, keeps your phone close."
+      },
+      "color": {
+        "zh": "粉色花朵",
+        "en": "Pink flower"
+      },
+      "fit": {
+        "zh": "通用（手腕链，不限型号）",
+        "en": "Universal (wrist strap, any phone model)"
+      },
+      "price": "$10–12",
+      "image": "",
+      "imageConcept": false,
+      "video": {
+        "mp4": "",
+        "youtube": "",
+        "poster": ""
+      }
+    },
+    {
+      "sku": "BC-02",
+      "category": "chains",
+      "title": {
+        "zh": "粉色甜心串珠手腕手机链（方块珠）",
+        "en": "Pink Sweet Beaded Phone Wrist Strap with Cube Beads"
+      },
+      "description": {
+        "zh": "粉色圆珠配透明方块珠，温柔清新。",
+        "en": "Soft pink round beads with clear cube beads. Fresh and gentle look."
+      },
+      "color": {
+        "zh": "粉色+透明方块珠",
+        "en": "Pink + clear cube beads"
+      },
+      "fit": {
+        "zh": "通用（手腕链，不限型号）",
+        "en": "Universal (wrist strap, any phone model)"
+      },
+      "price": "$10–12",
+      "image": "",
+      "imageConcept": false,
+      "video": {
+        "mp4": "",
+        "youtube": "",
+        "poster": ""
+      }
+    },
+    {
+      "sku": "BC-03",
+      "category": "chains",
+      "title": {
+        "zh": "粉色蝴蝶结花朵串珠手腕手机链",
+        "en": "Pink Bow & Flower Beaded Phone Wrist Strap"
+      },
+      "description": {
+        "zh": "粉色蝴蝶结和花朵吊饰，少女感十足。",
+        "en": "Pink bow and flower charms on a beaded wrist strap. Playful, girly style."
+      },
+      "color": {
+        "zh": "粉色蝴蝶结+花朵",
+        "en": "Pink bow + flower"
+      },
+      "fit": {
+        "zh": "通用（手腕链，不限型号）",
+        "en": "Universal (wrist strap, any phone model)"
+      },
+      "price": "$10–12",
+      "image": "",
+      "imageConcept": false,
+      "video": {
+        "mp4": "",
+        "youtube": "",
+        "poster": ""
+      }
+    },
+    {
+      "sku": "BC-04",
+      "category": "chains",
+      "title": {
+        "zh": "粉色玫瑰贝壳串珠手腕手机链",
+        "en": "Pink Rose & Shell Charm Beaded Phone Wrist Strap"
+      },
+      "description": {
+        "zh": "粉色玫瑰、贝壳和方块珠点缀，精致有层次。",
+        "en": "Pink rose, shell and cube bead accents for a delicate, layered look."
+      },
+      "color": {
+        "zh": "粉色玫瑰+贝壳",
+        "en": "Pink rose + shell"
+      },
+      "fit": {
+        "zh": "通用（手腕链，不限型号）",
+        "en": "Universal (wrist strap, any phone model)"
+      },
+      "price": "$10–12",
+      "image": "",
+      "imageConcept": false,
+      "video": {
+        "mp4": "",
+        "youtube": "",
+        "poster": ""
+      }
+    },
+    {
+      "sku": "BC-05",
+      "category": "chains",
+      "title": {
+        "zh": "白色珍珠串珠手腕手机链（金色扣）",
+        "en": "White Pearl Beaded Phone Wrist Strap with Gold Clasp"
+      },
+      "description": {
+        "zh": "白色珍珠配不规则白珠，金色龙虾扣，优雅百搭。",
+        "en": "White pearls with irregular white beads and a gold clasp. Elegant and easy to match."
+      },
+      "color": {
+        "zh": "白色珍珠",
+        "en": "White pearl"
+      },
+      "fit": {
+        "zh": "通用（手腕链，不限型号）",
+        "en": "Universal (wrist strap, any phone model)"
+      },
+      "price": "$10–12",
+      "image": "images/chain.jpg",
+      "imageConcept": true,
+      "video": {
+        "mp4": "",
+        "youtube": "",
+        "poster": ""
+      },
+      "imageAlt": {
+        "zh": "概念图：粉白珍珠串珠手机链，扣在浅粉手机壳上",
+        "en": "Concept image: a pink and white pearl phone chain on a pale pink case"
+      }
+    },
+    {
+      "sku": "BC-06",
+      "category": "chains",
+      "title": {
+        "zh": "奶油色珍珠管珠手腕手机链（金色扣）",
+        "en": "Cream Pearl Tube-Bead Phone Wrist Strap with Gold Clasp"
+      },
+      "description": {
+        "zh": "奶油色管珠配珍珠，简约高级。",
+        "en": "Cream tube beads with pearls. Minimal, chic and neutral."
+      },
+      "color": {
+        "zh": "奶油色",
+        "en": "Cream"
+      },
+      "fit": {
+        "zh": "通用（手腕链，不限型号）",
+        "en": "Universal (wrist strap, any phone model)"
+      },
+      "price": "$10–12",
+      "image": "",
+      "imageConcept": false,
+      "video": {
+        "mp4": "",
+        "youtube": "",
+        "poster": ""
+      }
+    },
+    {
+      "sku": "CB-01",
+      "category": "straps",
+      "title": {
+        "zh": "酒红色宽肩带斜挎手机挂绳（可调节）",
+        "en": "Burgundy Wide Crossbody Phone Strap, Adjustable"
+      },
+      "description": {
+        "zh": "宽肩带斜挎，减轻肩膀压力，长度可调，酒红皮质感。",
+        "en": "Wide crossbody strap for less shoulder pressure. Adjustable length, rich burgundy tone."
+      },
+      "color": {
+        "zh": "酒红色",
+        "en": "Burgundy"
+      },
+      "fit": {
+        "zh": "通用（需手机壳有挂绳孔/挂片）",
+        "en": "Universal (case needs a strap hole or a connector tab)"
+      },
+      "price": "$10–12",
+      "image": "",
+      "imageConcept": false,
+      "video": {
+        "mp4": "",
+        "youtube": "",
+        "poster": ""
+      }
+    },
+    {
+      "sku": "CB-02",
+      "category": "straps",
+      "title": {
+        "zh": "彩色编织绳斜挎手机挂绳",
+        "en": "Colorful Braided Rope Crossbody Phone Lanyard"
+      },
+      "description": {
+        "zh": "彩色编织绳，多色可选，斜挎解放双手，也可当挂脖。",
+        "en": "Colorful braided rope strap in many color combos. Wear crossbody or around the neck."
+      },
+      "color": {
+        "zh": "多色编织（紫/粉/蓝/黄/绿/橙/黑白等，具体可选色待确认）",
+        "en": "Multicolor braid (purple, pink, blue, yellow, green, orange, black-and-white, and others; exact colors to be confirmed)"
+      },
+      "fit": {
+        "zh": "通用（需手机壳有挂绳孔/挂片）",
+        "en": "Universal (case needs a strap hole or a connector tab)"
+      },
+      "price": "$10–12",
+      "image": "",
+      "imageConcept": false,
+      "video": {
+        "mp4": "",
+        "youtube": "",
+        "poster": ""
+      }
+    },
+    {
+      "sku": "MS-01",
+      "category": "rings",
+      "title": {
+        "zh": "银色磁吸圆环支架（带橙色指环带）",
+        "en": "Silver Magnetic Ring Stand with Orange Finger Strap"
+      },
+      "description": {
+        "zh": "磁吸圆环支架，可当指环握持，也可立起来看视频，银色配橙色点缀。",
+        "en": "Magnetic ring stand: use as a finger grip or fold out as a kickstand. Silver with an orange strap accent."
+      },
+      "color": {
+        "zh": "银色+橙色",
+        "en": "Silver + orange"
+      },
+      "fit": {
+        "zh": "iPhone 18 Pro / 18 Pro Max（需磁吸手机或磁吸壳）",
+        "en": "iPhone 18 Pro / 18 Pro Max (needs a magnetic phone or a magnetic case)"
+      },
+      "price": "$12–15",
+      "image": "",
+      "imageConcept": false,
+      "video": {
+        "mp4": "",
+        "youtube": "",
+        "poster": ""
+      }
+    },
+    {
+      "sku": "MS-02",
+      "category": "grips",
+      "title": {
+        "zh": "透明磁吸气囊支架",
+        "en": "Clear Magnetic Phone Grip Stand"
+      },
+      "description": {
+        "zh": "透明气囊款，简约不挡手机壳花色，可握持。",
+        "en": "Clear grip that doesn't hide your case design. Easy to hold."
+      },
+      "color": {
+        "zh": "透明",
+        "en": "Clear"
+      },
+      "fit": {
+        "zh": "iPhone 18 Pro / 18 Pro Max（需磁吸手机或磁吸壳）",
+        "en": "iPhone 18 Pro / 18 Pro Max (needs a magnetic phone or a magnetic case)"
+      },
+      "price": "$12–15",
+      "image": "",
+      "imageConcept": false,
+      "video": {
+        "mp4": "",
+        "youtube": "",
+        "poster": ""
+      }
+    },
+    {
+      "sku": "MW-01",
+      "category": "wallets",
+      "title": {
+        "zh": "棕色磁吸卡包支架",
+        "en": "Brown Magnetic Wallet Stand"
+      },
+      "description": {
+        "zh": "磁吸卡包，背面可翻开当支架，棕色。",
+        "en": "Magnetic card wallet that folds into a stand. Warm brown finish."
+      },
+      "color": {
+        "zh": "棕色",
+        "en": "Brown"
+      },
+      "fit": {
+        "zh": "iPhone 18 Pro / 18 Pro Max（需磁吸手机或磁吸壳）",
+        "en": "iPhone 18 Pro / 18 Pro Max (needs a magnetic phone or a magnetic case)"
+      },
+      "price": "$12–15",
+      "image": "",
+      "imageConcept": false,
+      "video": {
+        "mp4": "",
+        "youtube": "",
+        "poster": ""
+      }
+    },
+    {
+      "sku": "MW-02",
+      "category": "wallets",
+      "title": {
+        "zh": "红色磁吸卡包（带支架翻盖）",
+        "en": "Red Magnetic Card Wallet with Stand Flap"
+      },
+      "description": {
+        "zh": "红色磁吸卡包，可放卡片，翻盖可撑起手机。",
+        "en": "Red magnetic card wallet for your cards, with a flap that props up your phone."
+      },
+      "color": {
+        "zh": "红色",
+        "en": "Red"
+      },
+      "fit": {
+        "zh": "iPhone 18 Pro / 18 Pro Max（需磁吸手机或磁吸壳）",
+        "en": "iPhone 18 Pro / 18 Pro Max (needs a magnetic phone or a magnetic case)"
+      },
+      "price": "$12–15",
+      "image": "",
+      "imageConcept": false,
+      "video": {
+        "mp4": "",
+        "youtube": "",
+        "poster": ""
+      }
+    },
+    {
+      "sku": "PC-01",
+      "category": "cases",
+      "title": {
+        "zh": "粉色波点手机壳",
+        "en": "Pink Polka Dot Phone Case, Cute Aesthetic"
+      },
+      "description": {
+        "zh": "粉色底黑色小波点，甜美复古风。",
+        "en": "Pink case with small black polka dots. Sweet, retro aesthetic."
+      },
+      "color": {
+        "zh": "粉色波点",
+        "en": "Pink polka dots"
+      },
+      "fit": {
+        "zh": "iPhone 18 Pro（图中机型；Pro Max 是否有货待确认）",
+        "en": "iPhone 18 Pro (model shown; Pro Max availability is not confirmed)"
+      },
+      "price": "$15–18",
+      "image": "",
+      "imageConcept": false,
+      "video": {
+        "mp4": "",
+        "youtube": "",
+        "poster": ""
+      }
+    },
+    {
+      "sku": "PC-02",
+      "category": "cases",
+      "title": {
+        "zh": "透明波点手机壳（配透明串珠挂链）",
+        "en": "Clear Polka Dot Phone Case with Clear Beaded Charm Strap"
+      },
+      "description": {
+        "zh": "透明壳配黑色波点，附透明串珠挂链和蝴蝶结吊坠。",
+        "en": "Clear case with black polka dots, plus a clear beaded charm strap with a bow."
+      },
+      "color": {
+        "zh": "透明波点+透明串珠链",
+        "en": "Clear polka dots + clear beaded strap"
+      },
+      "fit": {
+        "zh": "iPhone 18 Pro（图中机型；Pro Max 是否有货待确认）",
+        "en": "iPhone 18 Pro (model shown; Pro Max availability is not confirmed)"
+      },
+      "price": "$15–18",
+      "image": "",
+      "imageConcept": false,
+      "video": {
+        "mp4": "",
+        "youtube": "",
+        "poster": ""
+      }
+    },
+    {
+      "sku": "PC-03",
+      "category": "cases",
+      "title": {
+        "zh": "黑白植物花纹手机壳",
+        "en": "Black & Cream Botanical Print Phone Case"
+      },
+      "description": {
+        "zh": "米白底黑色植物花纹，文艺复古。",
+        "en": "Cream case with black botanical print. Artsy, vintage feel."
+      },
+      "color": {
+        "zh": "黑白植物花纹",
+        "en": "Black and cream botanical"
+      },
+      "fit": {
+        "zh": "待确认（图中机型外观需核对）",
+        "en": "To be confirmed (the phone model in the picture still needs to be checked)"
+      },
+      "price": "$15–18",
+      "image": "",
+      "imageConcept": false,
+      "video": {
+        "mp4": "",
+        "youtube": "",
+        "poster": ""
+      }
+    },
+    {
+      "sku": "PC-04",
+      "category": "cases",
+      "title": {
+        "zh": "浅蓝大波点手机壳（Good Vibe 字样）",
+        "en": "Light Blue Big Polka Dot Phone Case"
+      },
+      "description": {
+        "zh": "浅蓝底黑色大波点，清爽活泼。",
+        "en": "Light blue case with big black polka dots. Fresh and playful."
+      },
+      "color": {
+        "zh": "浅蓝大波点",
+        "en": "Light blue big polka dots"
+      },
+      "fit": {
+        "zh": "待确认",
+        "en": "To be confirmed"
+      },
+      "price": "$15–18",
+      "image": "",
+      "imageConcept": false,
+      "video": {
+        "mp4": "",
+        "youtube": "",
+        "poster": ""
+      }
+    },
+    {
+      "sku": "SP-01",
+      "category": "screens",
+      "title": {
+        "zh": "高清钢化膜",
+        "en": "Clear Tempered Glass Screen Protector, iPhone 18 Pro/Pro Max"
+      },
+      "description": {
+        "zh": "高清透明钢化膜，日常防刮。",
+        "en": "Clear tempered glass for everyday scratch protection."
+      },
+      "color": {
+        "zh": "高清透明",
+        "en": "Clear"
+      },
+      "fit": {
+        "zh": "iPhone 18 Pro / 18 Pro Max",
+        "en": "iPhone 18 Pro / 18 Pro Max"
+      },
+      "price": "$6–8",
+      "image": "images/screen.jpg",
+      "imageConcept": true,
+      "video": {
+        "mp4": "",
+        "youtube": "",
+        "poster": ""
+      },
+      "imageAlt": {
+        "zh": "概念图：透明钢化膜悬在手机上方，旁边有一个浅色框",
+        "en": "Concept image: a clear screen protector above a phone, with a pale frame beside it"
+      }
+    },
+    {
+      "sku": "SP-02",
+      "category": "screens",
+      "title": {
+        "zh": "防窥钢化膜",
+        "en": "Privacy Tempered Glass Screen Protector, iPhone 18 Pro/Pro Max"
+      },
+      "description": {
+        "zh": "防窥钢化膜，侧面不易看到屏幕内容。",
+        "en": "Privacy glass helps keep your screen harder to see from the side."
+      },
+      "color": {
+        "zh": "防窥",
+        "en": "Privacy"
+      },
+      "fit": {
+        "zh": "iPhone 18 Pro / 18 Pro Max",
+        "en": "iPhone 18 Pro / 18 Pro Max"
+      },
+      "price": "$6–8",
+      "image": "",
+      "imageConcept": false,
+      "video": {
+        "mp4": "",
+        "youtube": "",
+        "poster": ""
+      }
+    },
+    {
+      "sku": "SP-03",
+      "category": "screens",
+      "title": {
+        "zh": "钢化膜+镜头保护膜套装",
+        "en": "Screen + Camera Lens Protector Set, iPhone 18 Pro/Pro Max"
+      },
+      "description": {
+        "zh": "屏幕钢化膜加镜头保护膜，前后一起保护。",
+        "en": "Screen glass plus camera lens protectors for front and back protection."
+      },
+      "color": {
+        "zh": "透明",
+        "en": "Clear"
+      },
+      "fit": {
+        "zh": "iPhone 18 Pro / 18 Pro Max",
+        "en": "iPhone 18 Pro / 18 Pro Max"
+      },
+      "price": "$6–8",
+      "image": "",
+      "imageConcept": false,
+      "video": {
+        "mp4": "",
+        "youtube": "",
+        "poster": ""
+      }
+    }
+  ]
+}
